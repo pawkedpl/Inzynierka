@@ -1,0 +1,14 @@
+{
+  "val_auc": 0.9855428796223445,
+  "test_auc": 0.9881735271034613,
+  "test_brier": 0.044693180316610126,
+  "temperature": 1.2000000000000002,
+  "samples": {
+    "train": 6723,
+    "val": 1441,
+    "test": 1441
+  },
+  "autocrop": true,
+  "crop_pad": 0.02,
+  "crop_min_keep": 0.3
+}

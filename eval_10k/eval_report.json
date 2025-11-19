@@ -1,0 +1,39 @@
+{
+  "thresholds": {
+    "fixed_0.5": {
+      "threshold": 0.5,
+      "tp": 633,
+      "fp": 55,
+      "tn": 708,
+      "fn": 45,
+      "accuracy": 0.9306037473976405,
+      "precision": 0.9200581395348837,
+      "recall": 0.9336283185840708,
+      "specificity": 0.927916120576671,
+      "f1": 0.9267935578330894
+    },
+    "best_on_val": {
+      "threshold": 0.635,
+      "tp": 623,
+      "fp": 35,
+      "tn": 728,
+      "fn": 55,
+      "accuracy": 0.9375433726578765,
+      "precision": 0.9468085106382979,
+      "recall": 0.9188790560471977,
+      "specificity": 0.9541284403669725,
+      "f1": 0.9326347305389222
+    }
+  },
+  "metrics_continuous": {
+    "roc_auc": 0.9838241377577255,
+    "pr_auc": 0.9848296770423608,
+    "brier": 0.05090033157534356
+  },
+  "sizes": {
+    "val": 1441,
+    "test": 1441
+  },
+  "used_temperature": 1.0,
+  "checkpoint": "C:\\Users\\pawke\\OneDrive\\Pulpit\\Inzynierka\\checkpoints_10k\\best.pt"
+}
